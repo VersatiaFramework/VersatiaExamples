@@ -35,7 +35,8 @@ lists what its example needs under Building.
 18. [VersatiaExample-Text-Messages](https://github.com/VersatiaFramework/VersatiaExample-Text-Messages): Shows messages: files under `messages/` reloaded with the plugin, filled with runtime arguments
 19. [VersatiaExample-Text-Styles](https://github.com/VersatiaFramework/VersatiaExample-Text-Styles): Shows styles: messages that name what a text is, the server's `styles.yml` saying how it looks, and a style and a tag of the plugin's own with the defaults it ships
 20. [VersatiaExample-Text-ServerPresentations](https://github.com/VersatiaFramework/VersatiaExample-Text-ServerPresentations): Shows presentations for the whole server: one plugin deciding how a player appears in every plugin's messages, with a card on hover and a rank
-21. [VersatiaExample-Modules-Database](https://github.com/VersatiaFramework/VersatiaExample-Modules-Database): Shows the Database module: player coins in a store loaded at login, migrations from the JAR, a transaction and a leaderboard read in the background
+21. [VersatiaExample-Text-ServerTags](https://github.com/VersatiaFramework/VersatiaExample-Text-ServerTags): Shows tags for the whole server: one plugin adding `<item:diamond>` to every plugin's texts, used by a plugin that knows nothing of it
+22. [VersatiaExample-Modules-Database](https://github.com/VersatiaFramework/VersatiaExample-Modules-Database): Shows the Database module: player coins in a store loaded at login, migrations from the JAR, a transaction and a leaderboard read in the background
 
 ## By topic
 
@@ -98,6 +99,7 @@ lists what its example needs under Building.
 | [VersatiaExample-Text-Messages](https://github.com/VersatiaFramework/VersatiaExample-Text-Messages) | Messages: files under `messages/` reloaded with the plugin, filled with runtime arguments | [Messages](https://versatia.dev/docs/messages) |
 | [VersatiaExample-Text-Styles](https://github.com/VersatiaFramework/VersatiaExample-Text-Styles) | Styles: messages that name what a text is, the server's `styles.yml` saying how it looks, and a style and a tag of the plugin's own with the defaults it ships | [Styles](https://versatia.dev/docs/messages/styles) |
 | [VersatiaExample-Text-ServerPresentations](https://github.com/VersatiaFramework/VersatiaExample-Text-ServerPresentations) | Presentations for the whole server: one plugin deciding how a player appears in every plugin's messages, with a card on hover and a rank | [Presentations for the whole server](https://versatia.dev/docs/messages/arguments#server-presentations) |
+| [VersatiaExample-Text-ServerTags](https://github.com/VersatiaFramework/VersatiaExample-Text-ServerTags) | Tags for the whole server: one plugin adding `<item:diamond>` to every plugin's texts, used by a plugin that knows nothing of it | [Tags for the whole server](https://versatia.dev/docs/messages/arguments#server-tags) |
 
 ### Modules
 
